@@ -3,6 +3,7 @@
   --text: #0f172a;
   --muted: #475569;
   --muted-light: #64748b;
+  --logo-blue: #5f7396;
   --line: #e2e8f0;
   --surface: #f8fafc;
   --surface-dark: #020617;
@@ -47,7 +48,7 @@ img { display: block; max-width: 100%; }
 }
 .accent, .accent-text, .link-accent { color: var(--brand); }
 .desktop-nav { display: flex; align-items: center; gap: 24px; }
-.nav-link { font-size: 0.95rem; color: var(--muted); font-weight: 600; }
+.nav-link { font-size: 0.95rem; color: var(--logo-blue); font-weight: 600; }
 .nav-link:hover, .nav-link.active { color: var(--brand); }
 
 .button {
