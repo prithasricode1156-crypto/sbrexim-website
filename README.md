@@ -31,4 +31,3 @@ npm run build
 - Email if needed
 - Google Maps embed and enquiry form on contact page
 - Company logo in `public/`
-
