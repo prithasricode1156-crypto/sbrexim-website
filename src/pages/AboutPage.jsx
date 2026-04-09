@@ -8,7 +8,7 @@ export default function AboutPage() {
           <SectionTitle
             eyebrow="About SBR EXIM Consultants"
             title="A sharper digital presence for an EXIM firm that needs to look established and capable."
-            text="This version of the website is styled around the stronger service packaging and operational credibility seen on Afleo, while staying tailored to your consultancy and service mix."
+            text="This version of the website is designed around stronger service packaging and operational credibility while staying tailored to your consultancy and service mix."
           />
           <p className="page-copy">
             The messaging is now broader and more commercial, so the business can speak to exporters,
@@ -18,7 +18,7 @@ export default function AboutPage() {
 
         <div className="soft-panel">
           {[
-            'Broader EXIM service positioning inspired by the reference site',
+            'Broader EXIM service positioning for exporters and importers',
             'Sharper home and services presentation for trust and credibility',
             'Expandable service pages for future SEO and lead generation',
             'A design direction that feels more like a modern trade solutions company',

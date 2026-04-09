@@ -87,7 +87,7 @@ export default function HomePage() {
             <SectionTitle
               eyebrow="Why Businesses Choose Us"
               title="A support model shaped around real paperwork, real timelines, and real follow-up."
-              text="The Afleo-style direction is reflected here through stronger positioning, broader EXIM coverage, and a more operational tone built around trust and execution."
+              text="Our positioning emphasizes broader EXIM coverage, stronger trust signals, and a more operational tone built around execution."
             />
           </div>
           <div className="stack-grid">
@@ -108,7 +108,7 @@ export default function HomePage() {
           <SectionTitle
             eyebrow="Our Services"
             title="Service areas designed like a modern EXIM solutions company."
-            text="Each service area has been rewritten to feel broader, clearer, and more commercially relevant, similar to the reference site while staying tailored to SBR EXIM Consultants."
+            text="Each service area is written to feel broader, clearer, and more commercially relevant while staying tailored to SBR EXIM Consultants."
           />
           <div className="card-grid card-grid-two">
             {serviceCards.map((service) => (

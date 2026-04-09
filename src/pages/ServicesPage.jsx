@@ -9,7 +9,7 @@ export default function ServicesPage() {
         <SectionTitle
           eyebrow="Service Coverage"
           title="Documentation, compliance, and EXIM support designed to feel complete."
-          text="This page now follows the broader commercial tone of the Afleo reference, with stronger service packaging for exporters, importers, and compliance-led businesses."
+          text="This page presents a broader commercial tone with stronger service packaging for exporters, importers, and compliance-led businesses."
         />
 
         <div className="card-grid card-grid-two">
