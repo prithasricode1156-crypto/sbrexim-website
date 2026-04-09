@@ -19,15 +19,15 @@ export default function ServiceDetailPage() {
   }
 
   return (
-    <section className="section">
+    <section className="section section-plain">
       <div className="container narrow-wrap">
-        <SectionTitle eyebrow="Service Detail" title={service.title} text={service.intro} />
+        <SectionTitle eyebrow="Service Area" title={service.title} text={service.intro} />
 
         <div className="detail-panel">
           <div className="stack-grid">
             {service.bullets.map((item) => (
               <div key={item} className="detail-item">
-                <div className="check-icon">✓</div>
+                <div className="check-icon">+</div>
                 <p>{item}</p>
               </div>
             ))}

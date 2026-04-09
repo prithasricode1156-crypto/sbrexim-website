@@ -1,5 +1,5 @@
 import SectionTitle from '../components/SectionTitle';
-import { brand } from '../data/siteData';
+import { brand, serviceCards } from '../data/siteData';
 
 export default function ContactPage() {
   return (
@@ -9,7 +9,7 @@ export default function ContactPage() {
           <SectionTitle
             eyebrow="Contact Us"
             title="Ready to discuss your EXIM requirement?"
-            text="Connect with us for practical guidance on documentation, registrations, compliance support, and export-import process assistance."
+            text="Connect with us for practical guidance on documentation, registrations, customs support, certifications, and end-to-end export-import process assistance."
           />
         </div>
 
@@ -72,9 +72,9 @@ export default function ContactPage() {
               <label htmlFor="service">Service Required</label>
               <select id="service" name="service" defaultValue="">
                 <option value="" disabled>Select a service</option>
-                <option>DGFT Services</option>
-                <option>Customs & ICEGATE</option>
-                <option>MEPZ / EOU / GST</option>
+                {serviceCards.map((service) => (
+                  <option key={service.slug}>{service.title}</option>
+                ))}
                 <option>General Consultation</option>
               </select>
             </div>

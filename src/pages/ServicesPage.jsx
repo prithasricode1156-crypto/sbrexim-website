@@ -4,17 +4,17 @@ import { serviceCards } from '../data/siteData';
 
 export default function ServicesPage() {
   return (
-    <section className="section section-muted">
+    <section className="section section-muted services-showcase">
       <div className="container">
         <SectionTitle
-          eyebrow="Service Pages"
-          title="A multi-page service structure that you can keep expanding."
-          text="Each of these sections can later become a detailed SEO page with your exact scope, requirements, and enquiry form."
+          eyebrow="Service Coverage"
+          title="Documentation, compliance, and EXIM support designed to feel complete."
+          text="This page now follows the broader commercial tone of the Afleo reference, with stronger service packaging for exporters, importers, and compliance-led businesses."
         />
 
-        <div className="card-grid card-grid-three">
+        <div className="card-grid card-grid-two">
           {serviceCards.map((service) => (
-            <article key={service.slug} className="service-card">
+            <article key={service.slug} className="service-card service-card-strong">
               <h3>{service.title}</h3>
               <p>{service.summary}</p>
               <ul>
@@ -22,7 +22,7 @@ export default function ServicesPage() {
                   <li key={item}>{item}</li>
                 ))}
               </ul>
-              <Link to={`/services/${service.slug}`} className="text-link">Open Page →</Link>
+              <Link to={`/services/${service.slug}`} className="text-link">Open service page</Link>
             </article>
           ))}
         </div>
